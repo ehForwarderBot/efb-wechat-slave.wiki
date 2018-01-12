@@ -1,1 +1,1 @@
-Welcome to the efb-wechat-slave wiki!
+这里是 EFB 微信从端的社区 Wiki。
