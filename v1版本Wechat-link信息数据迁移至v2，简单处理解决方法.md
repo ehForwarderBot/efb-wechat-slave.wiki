@@ -1,10 +1,10 @@
 ### 首先你应该两份数据tgdata.db的数据文件，
-* 一份是v1的重命名v1_tgdata.db方便区别
-* 一份是v2版的tgdata.db
+* 一份是v1的重命名`v1_tgdata.db`方便区别
+* 一份是v2版的`tgdata.db`
 
-### 使用sqlite工具（我使用的SQLiteStudio）打开两份数据
-1. 将v1_tgdata的表全部复制到tgdata，会提示重命名，然后在每个表明前加上v1_前缀方便区别
-
+### 使用sqlite工具（我使用的`SQLiteStudio`）打开两份数据
+1. 将`v1_tgdata`的表复制到`tgdata`，会提示重命名，然后在每个表明前加上v1_前缀方便区别，复制完如下图
+![image](https://user-images.githubusercontent.com/6993269/58238744-670e8e00-7d7a-11e9-824f-a655b94073e9.png)
 2. 执行下面的SQL，通过`slave_chat_name`将v1和v2版本的`slave_chat_uid`关联起来放在临时表种
 ```sql
 CREATE TABLE tmp_v2v1_slavechatinfo AS
