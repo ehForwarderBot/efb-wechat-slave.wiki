@@ -1,4 +1,4 @@
-> 本文持续收集 EH Forwarder Bot 2 及其各个组件所遇见的相关问题。内容持续更新中。
+> 本文持续收集 EH Forwarder Bot 2 及其各个组件所遇见的相关问题。内容持续更新中，欢迎投稿。
 
 # EH Forwarder Bot 框架（EFB）相关问题
 待完成。
