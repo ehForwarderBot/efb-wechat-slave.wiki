@@ -13,7 +13,13 @@ EFB 及其组件的所有数据都存储在 `EFB_DATA_PATH` 中，该路�
 待完成。
 
 # EFB QQ 从端（EQS）相关问题
-待完成。
+> 转载自 [EQS 项目文档](https://github.com/milkice233/efb-qq-slave/blob/master/README_zh-CN.rst)，排版有做调整。
+
+## Q：如何在主端（Telegram）撤回消息？
+如果 QQ 客户端支持该操作，请编辑该消息并在该消息前段加上 <code>rm`</code> 字样即可在 QQ 端撤回该消息。同时请注意发出的消息仅能在发出后 2 分钟内撤回。
+
+## Q：如何在主端（Telegram）编辑消息？
+直接使用 Telegram 的编辑消息功能即可。
 
 # EFB Facebook Messenger 从端（EFMS）相关问题
 待完成。
