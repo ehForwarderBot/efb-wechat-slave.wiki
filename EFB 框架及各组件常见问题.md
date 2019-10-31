@@ -10,12 +10,12 @@ EFB 及其组件的所有数据都存储在 `EFB_DATA_PATH` 中，该路�
 如要仅备份 ETM 的绑定数据的话，可以直接备份其中的数据库文件。默认位于 `$HOME/.ehforwarderbot/profiles/default/blueset.telegram/tgdata.db`，根据「配置档案」和运行实例 ID 的不同而会有所变化。该数据库里面保存了所有的会话绑定、消息历史、从端会话信息缓存等数据。
 
 # EFB 微信从端（EWS）相关问题
-## Q:为什么我无法登陆微信？
-在启动EWS时，通常会提示用户扫描二维码，或通过手机确认登陆。如果出现类似以下的报错：
+## Q：为什么我无法登陆微信？
+在启动 EWS 时，通常会提示用户扫描二维码，或通过手机确认登陆。如果出现类似以下的报错：
 ```
 File "/user/lib/python3.7/site-packeges/itchat/components/hotreload.py"
      self.loginInfo['User'] = templates.User(self.loginInfo['User'])
-KeyError:O 'User'
+KeyError: 'User'
 ```
 则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考[关于微信网页版被禁止使用的调查报告（英语）](https://github.com/blueset/efb-wechat-slave/wiki/关于微信网页版被禁止使用的调查报告（英语）)。
 
