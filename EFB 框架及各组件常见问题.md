@@ -17,7 +17,7 @@ File "/user/lib/python3.7/site-packeges/itchat/components/hotreload.py"
      self.loginInfo['User'] = templates.User(self.loginInfo['User'])
 KeyError:O 'User'
 ```
-则有可能时网页版微信被封禁。请在电脑端访问 [网页版微信](https://web.wechat.com) 确认自己网页版微信是否可以正常使用。详情可参考[关于微信网页版被禁止使用的调查报告（英语）](https://github.com/blueset/efb-wechat-slave/wiki/关于微信网页版被禁止使用的调查报告（英语）)
+则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考[关于微信网页版被禁止使用的调查报告（英语）](https://github.com/blueset/efb-wechat-slave/wiki/关于微信网页版被禁止使用的调查报告（英语）)。
 
 # EFB QQ 从端（EQS）相关问题
 > 转载自 [EQS 项目文档](https://github.com/milkice233/efb-qq-slave/blob/master/README_zh-CN.rst)，排版有做调整。
