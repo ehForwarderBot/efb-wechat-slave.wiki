@@ -1,13 +1,7 @@
 > 本文持续收集 EH Forwarder Bot 2 及其各个组件所遇见的相关问题。内容持续更新中，欢迎投稿。
 
 # EH Forwarder Bot 框架（EFB）相关问题
-## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
-从 Telegram 向从端发送消息后， 有时会收到如下错误提示：
-```
-Message is not sent.
-ResponseError('err_code: 1; err_msg: ',)
-```
-在 EFB 中， 所有未知原因导致的错误都会返回 `err_code: 1`。遇到此类问题（事实上应该是遇到任何错误时）， 请提供相关错误日志方便开发者定位问题原因。 
+待完成。
 
 # EFB Telegram 主端（ETM）相关问题
 ## Q：如何备份会话绑定（link）数据？
@@ -24,6 +18,14 @@ File "/user/lib/python3.7/site-packeges/itchat/components/hotreload.py"
 KeyError: 'User'
 ```
 则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考[关于微信网页版被禁止使用的调查报告（英语）](https://github.com/blueset/efb-wechat-slave/wiki/关于微信网页版被禁止使用的调查报告（英语）)。
+
+
+## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
+向微信发送消息后，有时会收到如下错误提示：
+```
+ResponseError('err_code: 1; err_msg: ',)
+```
+该错误提示来自网页版微信服务器，目前出现原因不详。如果各位使用者有发现任何规律，欢迎到 [#55](https://github.com/blueset/efb-wechat-slave/issues) 留言。
 
 # EFB QQ 从端（EQS）相关问题
 > 转载自 [EQS 项目文档](https://github.com/milkice233/efb-qq-slave/blob/master/README_zh-CN.rst)，排版有做调整。
