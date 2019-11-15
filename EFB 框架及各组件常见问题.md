@@ -1,7 +1,13 @@
 > 本文持续收集 EH Forwarder Bot 2 及其各个组件所遇见的相关问题。内容持续更新中，欢迎投稿。
 
 # EH Forwarder Bot 框架（EFB）相关问题
-待完成。
+## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
+从 Telegram 向从端发送消息后， 有时会收到如下错误提示：
+```
+Message is not sent.
+ResponseError('err_code: 1; err_msg: ',)
+```
+在 EFB 中， 所有未知原因导致的错误都会返回 `err_code: 1`。遇到此类问题（事实上应该时遇到任何错误时）， 请提供相关错误日志方便开发者定位问题原因。 
 
 # EFB Telegram 主端（ETM）相关问题
 ## Q：如何备份会话绑定（link）数据？
