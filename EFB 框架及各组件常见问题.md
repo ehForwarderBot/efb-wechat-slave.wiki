@@ -17,8 +17,9 @@ File "/user/lib/python3.7/site-packeges/itchat/components/hotreload.py"
      self.loginInfo['User'] = templates.User(self.loginInfo['User'])
 KeyError: 'User'
 ```
-则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考[关于微信网页版被禁止使用的调查报告（英语）](https://github.com/blueset/efb-wechat-slave/wiki/关于微信网页版被禁止使用的调查报告（英语）)。
+则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考 [#7]。
 
+[#7]: https://github.com/blueset/efb-wechat-slave/issues/7
 
 ## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
 向微信发送消息后，有时会收到如下错误提示：
