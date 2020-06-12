@@ -20,6 +20,16 @@ KeyError: 'User'
 则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考 [#7]。
 
 [#7]: https://github.com/blueset/efb-wechat-slave/issues/7
+## Q： 启动 EFB 的时候出错了！
+出现了类似如下的错误：
+` self.user_names, self.wxids, self.remark_names, self.captions = pickle.load(fp)`
+
+此类错误一般是记录从端（如微信从端）状态的文件损害导致。
+
+以微信从端为例，请删除从端配置文件目录下的 wxpy.pkl 或 wxpy_puid.pkl 重试。
+`rm  ~/.ehforwarderbot/profiles/default/blueset.wechat/*.pkl`
+
+请注意， pkl 文件的世纪路径可能有所不同 （尤其在使用 Docker 的情况）
 
 ## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
 向微信发送消息后，有时会收到如下错误提示：
