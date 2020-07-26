@@ -1,4 +1,4 @@
-> Written for EFB 2.0.0b10; ETM 2.0.0b11; EWS 2.0.0a12
+> Written for EFB 2.0.0; ETM 2.0.0; EWS 2.0.0
 
 > **注意**：  
 > 本内容是一个非正式支持的 Hack，且未经过测试。项目维护者及作者没有义务对下述内容提供任何支持，且不对该内容产生的任何后果负任何责任。
@@ -21,7 +21,7 @@
     >>> chats = ews.get_chats()
     >>> # 提取出所有需要批量绑定的会话，例如这里要提取所有非公众号
     >>> # 具体可使用的参数请参考 EFB 和 EWS 的说明文档
-    >>> to_link = [i.chat_uid for i in chats if not i.vendor_specific.get('is_mp', False)]
+    >>> to_link = [i.uid for i in chats if not i.vendor_specific.get('is_mp', False)]
     >>> # 绑定到指定会话
     >>> tg_grp_id = -3324225
     >>> for i in to_link:
