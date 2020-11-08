@@ -27,9 +27,10 @@ KeyError: 'User'
 此类错误一般是记录从端（如微信从端）状态的文件损害导致。
 
 以微信从端为例，请删除从端配置文件目录下的 wxpy.pkl 或 wxpy_puid.pkl 重试。
+注意前者记录微信登录信息，后者记录 Link 信息。因此删除之后 Link 会丢失
 `rm  ~/.ehforwarderbot/profiles/default/blueset.wechat/*.pkl`
 
-请注意， pkl 文件的世纪路径可能有所不同 （尤其在使用 Docker 的情况）
+请注意， pkl 文件的实际路径可能有所不同 （尤其在使用 Docker 的情况）
 
 ## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
 向微信发送消息后，有时会收到如下错误提示：
