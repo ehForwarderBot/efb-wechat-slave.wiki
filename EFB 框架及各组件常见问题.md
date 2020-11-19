@@ -20,7 +20,7 @@ KeyError: 'User'
 则有可能时网页版微信被封禁。请在电脑端访问[网页版微信](https://web.wechat.com)确认自己网页版微信是否可以正常使用。详情可参考 [#7]。
 
 [#7]: https://github.com/blueset/efb-wechat-slave/issues/7
-## Q： 启动 EFB 的时候出错了！
+## Q： 启动 EFB 的时候出错了?
 出现了类似如下的错误：
 ` self.user_names, self.wxids, self.remark_names, self.captions = pickle.load(fp)`
 
@@ -31,6 +31,23 @@ KeyError: 'User'
 `rm  ~/.ehforwarderbot/profiles/default/blueset.wechat/*.pkl`
 
 请注意， pkl 文件的实际路径可能有所不同 （尤其在使用 Docker 的情况）
+
+## Q: 如何备份微信从端的数据？
+微信从端的数据默认位于
+```
+$HOME/.ehforwarderbot/profiles/default/blueset.wechat
+```
+其中主要包括三个文件， 分别是：
+* config.yaml: 从端的配置信息
+* wxpy.pkl： 微信的登录信息， 用来维持微信的登录状态
+* wxpy_puid.pkl： 微信的会话 ID， 用于维持 Link。
+
+可以通过以下两条命令对相关文件进行备份：
+
+```
+mkdir -p $HOME/.ehforwarderbot/profiles/default/bak
+cp -r $HOME/.ehforwarderbot/profiles/default/blueset.wechat $HOME/.ehforwarderbot/profiles/default/bak/blueset.wechat.$(date +"%Y%m%d")
+```
 
 ## Q: 发送消息后为什么收到了 `err_code: 1` 的错误提示？
 向微信发送消息后，有时会收到如下错误提示：
